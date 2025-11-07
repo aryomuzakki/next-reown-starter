@@ -1,10 +1,12 @@
 import { Button } from "@/components/ui/button";
+import { ArrowRightIcon } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center font-sans">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 sm:items-start">
+    <>
+      <>
         <Image
           className="dark:invert"
           src="/next.svg"
@@ -37,6 +39,14 @@ export default function Home() {
             {" "}center.
           </p>
         </div>
+        <div className="">
+          <Button asChild>
+            <Link href="/reown">
+              Reown Page
+              <ArrowRightIcon />
+            </Link>
+          </Button>
+        </div>
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
           <Button asChild>
             <a
@@ -64,7 +74,7 @@ export default function Home() {
             </a>
           </Button>
         </div>
-      </main>
-    </div>
+      </>
+    </>
   );
 }

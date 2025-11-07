@@ -7,7 +7,7 @@ const hideConsole = process.env.HIDE_CONSOLE
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
-  serverExternalPackages: ["pino"],
+  serverExternalPackages: ["pino", "pino-pretty", "lokijs", "encoding"],
   poweredByHeader: false,
   typescript: { ignoreBuildErrors: true },
   compiler: { removeConsole: hideConsole },
